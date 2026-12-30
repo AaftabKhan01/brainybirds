@@ -35,7 +35,7 @@ const features = [
   {
     icon: Lightbulb,
     title: "Fun & Creative Learning",
-    description: "Art, music, dance, drama and sports for well-rounded growth.",
+    description: "Art, robotics, science experiments and sports for well-rounded growth.",
   },
 ];
 

@@ -15,7 +15,7 @@ export function Hero() {
         <div className="flex flex-col items-start gap-6">
           <span className="animate-slide-up inline-flex items-center gap-2 rounded-full bg-secondary px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary">
             <span className="h-1.5 w-1.5 rounded-full bg-leaf" aria-hidden="true" />
-            Play Group to 8th Class &middot; Shivpuri &middot; On CBSE pattern
+            Play Group to 8th Class &middot; Shivpuri &middot; CBSE pattern
           </span>
 
           <h1

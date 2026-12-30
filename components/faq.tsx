@@ -27,7 +27,7 @@ const faqs = [
   {
     question: "What is your teaching approach?",
     answer:
-      "We combine play-based learning with smart digital classrooms, robotics and science activities, art, music and drama, so children grow cognitively, socially and emotionally.",
+      "We combine play-based learning with smart digital classrooms, robotics and science activities, art and sports, so children grow cognitively, socially and emotionally.",
   },
 ];
 

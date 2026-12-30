@@ -1,6 +1,6 @@
 "use client";
 
-import { Baby, CheckCircle2, Drama, Rainbow, Target, Tent, type LucideIcon } from "lucide-react";
+import { Baby, Bot, CheckCircle2, Rainbow, Target, Tent, type LucideIcon } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const advantages = [
@@ -27,8 +27,8 @@ const leftColumn: Tile[] = [
     iconClassName: "h-16 w-16 text-leaf md:h-20 md:w-20",
   },
   {
-    icon: Drama,
-    label: "Music, Dance & Drama",
+    icon: Bot,
+    label: "Robotics",
     className: "h-44 bg-accent/25 md:h-52",
     iconClassName: "h-12 w-12 text-accent-foreground md:h-14 md:w-14",
   },
@@ -112,8 +112,7 @@ export function About() {
             </p>
             <p className="text-pretty">
               Our caring teachers give personal attention to every child. We focus on overall child development
-              through creative activities, robotics, science experiments, music, dance and drama, building confidence
-              and good habits.
+              through creative activities, robotics, science experiments, building confidence and good habits.
             </p>
             <div className="flex flex-wrap gap-4 rounded-2xl bg-secondary p-4">
               <div className="flex flex-col">
@@ -121,12 +120,8 @@ export function About() {
                 <span className="font-display text-lg font-semibold text-foreground">PS 124160</span>
               </div>
               <div className="flex flex-col">
-                <span className="text-xs font-bold uppercase text-muted-foreground">UDISE Code</span>
-                <span className="font-display text-lg font-semibold text-foreground">23064102085</span>
-              </div>
-              <div className="flex flex-col">
-                <span className="text-xs font-bold uppercase text-muted-foreground">Affiliation</span>
-                <span className="font-display text-lg font-semibold text-foreground">On CBSE pattern</span>
+                <span className="text-xs font-bold uppercase text-muted-foreground">Pattern</span>
+                <span className="font-display text-lg font-semibold text-foreground">CBSE pattern</span>
               </div>
             </div>
           </div>
