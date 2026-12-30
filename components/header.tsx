@@ -92,7 +92,7 @@ export function Header() {
                 Brainy Birds School
               </span>
               <span className="text-xs font-semibold text-muted-foreground">Nurturing Bright Minds</span>
-              <span className="text-[10px] font-medium text-muted-foreground/75">CBSE pattern</span>
+              <span className="text-[10px] font-medium text-muted-foreground/75">CBSE pattern · UDISE: 23064102085</span>
             </span>
           </Link>
 
